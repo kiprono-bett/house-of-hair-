@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-emerald-900: #0f393b;
+  --color-emerald-800: #164a4d;
+  --color-gold-400: #d4af37;
+  --color-gold-500: #b5952f;
+  --color-cream: #f9f9f5;
+
+  /* Fonts */
+  --font-serif: var(--font-serif), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Base Styles */
+:root {
+  --foreground-rgb: 25, 25, 25;
+  --background-rgb: 249, 249, 245;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
